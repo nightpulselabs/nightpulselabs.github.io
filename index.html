@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nightpulse Labs — Self-Hosted IT-Ops &amp; SecOps Tools</title>
+  <meta name="description" content="Lean, self-hosted IT-Ops, SecOps, and NOC tools with full source code, one-time purchase, zero subscriptions, and zero telemetry." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/logo.jpg" />
+  <meta property="og:title" content="Nightpulse Labs — Self-Hosted IT-Ops &amp; SecOps Tools" />
+  <meta property="og:description" content="Lean, self-hosted IT-Ops, SecOps, and NOC tools with full source code, one-time purchase, zero subscriptions, and zero telemetry." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://nightpulselabs.com/assets/banner.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="np-surface np-grid-bg antialiased min-h-screen flex flex-col">
+    <header class="border-b border-slate-800/80 bg-[#070B12]/95 sticky top-0 z-20 backdrop-blur">
+      <div class="max-w-[1680px] mx-auto px-4 sm:px-6 xl:px-14 py-2.5 np-header-grid">
+        <nav aria-label="Primary navigation" class="np-nav-left text-xs md:text-sm text-slate-300">
+          <a href="index.html" class="text-cyan-400 font-semibold transition" aria-current="page">Home</a>
+          <a href="downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+        </nav>
+
+        <a href="index.html" class="np-header-brand shrink-0" aria-label="Nightpulse Labs Home">
+          <img src="assets/banner.png" width="654" height="176" alt="Nightpulse Labs — Self-Hosted IT Ops and NOC Tools" class="np-header-banner max-w-full object-contain" />
+        </a>
+
+        <nav aria-label="Community and shop navigation" class="np-nav-right text-xs md:text-sm text-slate-300">
+          <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Reddit</a>
+          <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">GitHub</a>
+          <a href="https://nightpulselabs.gumroad.com" target="_blank" rel="noopener noreferrer" class="np-bg-cyan font-semibold px-4 py-2 rounded-lg transition">Shop</a>
+        </nav>
+      </div>
+    </header>
+
+  <main class="flex-1">
+    <!-- Hero Split -->
+    <div class="max-w-[1680px] mx-auto px-6 xl:px-14 py-12 xl:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-mono">
+          <span class="w-2 h-2 rounded-full bg-cyan-400" aria-hidden="true"></span>
+          100% Local · Zero Telemetry · Full Source Code
+        </div>
+        <h1 class="text-3xl sm:text-4xl xl:text-5xl font-bold tracking-tight leading-tight text-slate-100">
+          Lean, self-hosted IT-Ops &amp; SecOps tools — <span class="np-cyan">zero SaaS bloat.</span>
+        </h1>
+        <p class="text-sm xl:text-base text-slate-300 leading-relaxed max-w-2xl">
+          Built for sysadmins who want fast, private operational visibility. Pay once, own the full source code, and run locally on Docker, Windows, Linux, or Raspberry Pi.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#tools" class="np-bg-cyan text-sm font-semibold px-5 py-3 rounded-lg transition">Explore Self-Hosted Tools</a>
+          <a href="downloads.html" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-sm font-medium px-5 py-3 rounded-lg transition">Preview User Manuals (PDF)</a>
+        </div>
+      </div>
+
+      <!-- Simulated NOC Wallboard Preview (clearly labeled as Example data / Demo) -->
+      <div class="lg:col-span-5">
+        <div class="np-card np-glow rounded-xl p-5 space-y-3.5 font-mono text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" class="w-5 h-5" aria-hidden="true">
+                <rect x="4" y="4" width="56" height="56" rx="15" fill="#070B12" stroke="#1e2b40" stroke-width="2"/>
+                <path d="M13 33.5 H22.5 L25.5 27.5 L29.5 16 L34.5 47 L38.5 25 L41.5 36.5 L44.5 33.5 H51" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-cyan-400 font-semibold">NOC STATUS · 127.0.0.1</span>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/30 text-amber-300 font-semibold">Example data / Demo</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-[#070B12] border border-slate-800 rounded-lg p-3">
+              <div class="text-slate-400 text-xs">M365 Exchange</div>
+              <div class="text-emerald-400 font-semibold mt-1">● Operational</div>
+            </div>
+            <div class="bg-[#070B12] border border-slate-800 rounded-lg p-3">
+              <div class="text-slate-400 text-xs">Entra App Secrets</div>
+              <div class="text-amber-300 font-semibold mt-1">▲ 2 expiring &lt;14d</div>
+            </div>
+            <div class="bg-[#070B12] border border-slate-800 rounded-lg p-3">
+              <div class="text-slate-400 text-xs">SSL Certs (18)</div>
+              <div class="text-emerald-400 font-semibold mt-1">● All Valid</div>
+            </div>
+            <div class="bg-[#070B12] border border-slate-800 rounded-lg p-3">
+              <div class="text-slate-400 text-xs">Daily CVE Brief</div>
+              <div class="text-cyan-400 font-semibold mt-1">3 stack matches</div>
+            </div>
+          </div>
+          <div class="bg-[#070B12] border border-slate-800 rounded-lg px-3.5 py-2.5 text-slate-400 flex items-center justify-between">
+            <span>Telemetry sent (demo):</span>
+            <span class="text-emerald-400 font-semibold">0 bytes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust Bar (aligned to content width) -->
+    <div id="principles" class="max-w-[1680px] mx-auto px-6 xl:px-14">
+      <div class="rounded-xl border border-slate-800/80 bg-[#0A101B] px-6 py-5 grid grid-cols-2 sm:grid-cols-4 gap-6 text-sm text-center">
+        <div><span class="np-cyan font-semibold">One-Time Purchase</span><div class="text-slate-300 mt-0.5">No monthly subscriptions</div></div>
+        <div><span class="np-cyan font-semibold">Full Source Code</span><div class="text-slate-300 mt-0.5">Inspect &amp; customize freely</div></div>
+        <div><span class="np-cyan font-semibold">Zero Telemetry</span><div class="text-slate-300 mt-0.5">No cloud lock-in, no CDNs</div></div>
+        <div><span class="np-cyan font-semibold">Swiss-Crafted</span><div class="text-slate-300 mt-0.5">Built for real IT ops</div></div>
+      </div>
+    </div>
+
+    <!-- Products Grid (4 columns on 16:9 desktop, 2x2 on 4:3, 1 col on mobile) -->
+    <div id="tools" class="max-w-[1680px] mx-auto px-6 xl:px-14 py-12 space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-100">Self-Hosted Pro Tools</h2>
+          <p class="text-sm text-slate-300 mt-1">Instant download via Gumroad or itch.io · 14-day fair refund if it doesn't work in your environment.</p>
+        </div>
+        <span class="text-xs font-mono text-cyan-400">All products at v1.1.0</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+        <!-- Card 1 -->
+        <article class="np-card np-card-hover rounded-xl p-5 flex flex-col justify-between gap-4 transition">
+          <div class="space-y-3">
+            <a href="tools/entra-ssl-radar.html" class="block rounded-lg overflow-hidden border border-slate-800 bg-[#070B12]">
+              <img src="assets/screenshots/entra-ssl-radar.png" width="1280" height="720" alt="Entra ID and SSL Expiry Radar preview" class="np-card-thumb" />
+            </a>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Node.js · Docker</span>
+              <span class="text-lg font-bold text-slate-100">$29</span>
+            </div>
+            <h3 class="text-base font-semibold text-slate-100">Entra ID &amp; SSL Expiry Radar</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">Monitor Entra ID app secrets, SAML certificates &amp; multi-tenant SSL endpoints with 60/30/14/7-day alerts and CSV/PDF export.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-800/80 text-xs">
+            <a href="tools/entra-ssl-radar.html" class="np-bg-cyan font-semibold px-3 py-1.5 rounded-md transition">View Details</a>
+            <a href="https://nightpulselabs.gumroad.com/l/entra-ssl-expiry-radar" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">Gumroad</a>
+            <a href="https://nightpulselab.itch.io/entra-ssl-expiry-radar" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">itch.io</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="np-card np-card-hover rounded-xl p-5 flex flex-col justify-between gap-4 transition">
+          <div class="space-y-3">
+            <a href="tools/m365-service-health-ticker.html" class="block rounded-lg overflow-hidden border border-slate-800 bg-[#070B12]">
+              <img src="assets/screenshots/m365-service-health-ticker.png" width="1600" height="900" alt="M365 Service Health Live-Ticker preview" class="np-card-thumb" />
+            </a>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Docker · Win · Pi</span>
+              <span class="text-lg font-bold text-slate-100">$19</span>
+            </div>
+            <h3 class="text-base font-semibold text-slate-100">M365 Service Health Live-Ticker</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">Dark-mode 16:9 / 21:9 NOC wallboard with color-adaptive marquee ticker, shift notes &amp; 1-click EN/DE management reports.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-800/80 text-xs">
+            <a href="tools/m365-service-health-ticker.html" class="np-bg-cyan font-semibold px-3 py-1.5 rounded-md transition">View Details</a>
+            <a href="https://nightpulselabs.gumroad.com/l/m365-service-health-ticker" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">Gumroad</a>
+            <a href="https://nightpulselab.itch.io/m365-service-health-ticker" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">itch.io</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="np-card np-card-hover rounded-xl p-5 flex flex-col justify-between gap-4 transition">
+          <div class="space-y-3">
+            <a href="tools/daily-secops-brief.html" class="block rounded-lg overflow-hidden border border-slate-800 bg-[#070B12]">
+              <img src="assets/screenshots/daily-secops-brief-card.png" width="1280" height="720" alt="Daily SecOps Brief preview" class="np-card-thumb" />
+            </a>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Python · Zero-Pip</span>
+              <span class="text-lg font-bold text-slate-100">$19</span>
+            </div>
+            <h3 class="text-base font-semibold text-slate-100">Daily SecOps Brief</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">Automated dark-mode morning security briefing matching NVD CVEs &amp; feeds against your own <code class="text-cyan-300">tech_stack.json</code>.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-800/80 text-xs">
+            <a href="tools/daily-secops-brief.html" class="np-bg-cyan font-semibold px-3 py-1.5 rounded-md transition">View Details</a>
+            <a href="https://nightpulselabs.gumroad.com/l/daily-secops-brief" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">Gumroad</a>
+            <a href="https://nightpulselab.itch.io/daily-secops-brief" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">itch.io</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="np-card np-card-hover rounded-xl p-5 flex flex-col justify-between gap-4 transition">
+          <div class="space-y-3">
+            <a href="tools/command-tab.html" class="block rounded-lg overflow-hidden border border-slate-800 bg-[#070B12]">
+              <img src="assets/screenshots/command-tab.png" width="1600" height="900" alt="Nightpulse Command Tab preview" class="np-card-thumb" />
+            </a>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Chrome · Edge · Brave</span>
+              <span class="text-lg font-bold text-slate-100">$9</span>
+            </div>
+            <h3 class="text-base font-semibold text-slate-100">Nightpulse Command Tab</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">Local-first new-tab command center with app tiles, custom themes &amp; searchable IndexedDB notes. Zero cloud accounts.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-800/80 text-xs">
+            <a href="tools/command-tab.html" class="np-bg-cyan font-semibold px-3 py-1.5 rounded-md transition">View Details</a>
+            <a href="https://nightpulselabs.gumroad.com/l/command-tab" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">Gumroad</a>
+            <a href="https://nightpulselab.itch.io/command-tab" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-slate-200 hover:border-cyan-500/50 transition">itch.io</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Starter Bundle Banner (hidden until bundle is live on Gumroad)
+      <div class="rounded-xl p-6 bg-gradient-to-r from-cyan-950/60 to-slate-900 border border-cyan-500/30 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Starter Bundle</div>
+          <div class="text-lg font-bold text-slate-100 mt-0.5">Nightpulse IT-Ops Starter Bundle — $35 <span class="text-slate-400 line-through text-sm font-normal">$47</span></div>
+          <div class="text-sm text-slate-300 mt-0.5">M365 Live-Ticker + Daily SecOps Brief + Command Tab in one bundle.</div>
+        </div>
+        <a href="https://nightpulselabs.gumroad.com" target="_blank" rel="noopener noreferrer" class="np-bg-cyan text-sm font-semibold px-5 py-2.5 rounded-lg transition">Get Bundle ($35)</a>
+      </div>
+      -->
+    </div>
+
+    <!-- Free CLI Section (aligned to content width) -->
+    <div id="free-clis" class="max-w-[1680px] mx-auto px-6 xl:px-14 py-6">
+      <div class="rounded-xl border border-slate-800/80 bg-[#0A101B] p-6 space-y-5">
+        <h2 class="text-xl font-bold text-slate-100">Try Free Open-Source CLIs First (MIT)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-xs">
+          <a href="https://github.com/nightpulselabs/m365-service-health-cli" target="_blank" rel="noopener noreferrer" class="np-card np-card-hover rounded-lg p-4 space-y-1.5 block transition">
+            <div class="text-cyan-400 font-semibold text-sm">m365-service-health-cli</div>
+            <div class="text-slate-300">PowerShell · Microsoft Graph</div>
+            <div class="bg-[#070B12] p-2.5 rounded text-slate-200 mt-2">.\Get-M365ServiceHealth.ps1</div>
+          </a>
+          <a href="https://github.com/nightpulselabs/nvd-cve-check-cli" target="_blank" rel="noopener noreferrer" class="np-card np-card-hover rounded-lg p-4 space-y-1.5 block transition">
+            <div class="text-cyan-400 font-semibold text-sm">nvd-cve-check-cli</div>
+            <div class="text-slate-300">PowerShell · NIST NVD v2.0</div>
+            <div class="bg-[#070B12] p-2.5 rounded text-slate-200 mt-2">.\Get-RecentCVEs.ps1 -Days 7</div>
+          </a>
+          <a href="https://github.com/nightpulselabs/ssl-expiry-check-cli" target="_blank" rel="noopener noreferrer" class="np-card np-card-hover rounded-lg p-4 space-y-1.5 block transition">
+            <div class="text-cyan-400 font-semibold text-sm">ssl-expiry-check-cli</div>
+            <div class="text-slate-300">Node.js 18+ · Direct TLS</div>
+            <div class="bg-[#070B12] p-2.5 rounded text-slate-200 mt-2">node ssl-expiry-check.js host</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+    <footer class="border-t border-slate-800 bg-[#070B12]">
+      <div class="max-w-[1680px] mx-auto px-6 xl:px-14 py-6 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <a href="index.html" class="shrink-0" aria-label="Nightpulse Labs Home">
+            <img src="assets/logo.jpg" width="400" height="400" alt="Nightpulse Labs logo" class="np-footer-logo rounded-lg border border-cyan-500/30 object-cover" />
+          </a>
+          <div>© 2026 Nightpulse Labs · Switzerland · Zero Cookies · Zero Telemetry</div>
+        </div>
+        <div class="flex flex-wrap gap-5">
+          <a href="downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+          <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">GitHub</a>
+          <a href="https://x.com/NightpulseLabs" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">X (@NightpulseLabs)</a>
+          <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Reddit</a>
+          <a href="privacy.html" class="hover:text-cyan-400 transition">Privacy</a>
+          <a href="terms.html" class="hover:text-cyan-400 transition">Terms</a>
+          <a href="imprint.html" class="hover:text-cyan-400 transition">Imprint</a>
+          <a href="mailto:info@nightpulselabs.com" class="hover:text-cyan-400 transition">info@nightpulselabs.com</a>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>
