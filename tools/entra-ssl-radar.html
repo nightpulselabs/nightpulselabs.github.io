@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entra ID & SSL Expiry Radar — Nightpulse Labs</title>
+  <meta name="description"
+    content="Self-hosted web dashboard to monitor Entra ID app secrets, SAML certificates, and multi-tenant SSL endpoints with 60/30/14/7-day alerts and CSV/PDF export." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <meta property="og:title" content="Entra ID &amp; SSL Expiry Radar — Nightpulse Labs" />
+  <meta property="og:description"
+    content="Self-hosted Node.js &amp; Docker dashboard for Entra ID app secrets, SAML certs, and SSL endpoints. One-time $29, full source code, zero telemetry." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://nightpulselabs.com/assets/screenshots/entra-ssl-radar.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="np-surface antialiased min-h-screen flex flex-col">
+  <header class="border-b border-slate-800/80 bg-[#070B12]/95 sticky top-0 z-20 backdrop-blur">
+    <div class="max-w-[1680px] mx-auto px-4 sm:px-6 xl:px-14 py-2.5 np-header-grid">
+      <nav aria-label="Primary navigation" class="np-nav-left text-xs md:text-sm text-slate-300">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+      </nav>
+
+      <a href="../index.html" class="np-header-brand shrink-0" aria-label="Nightpulse Labs Home">
+        <img src="../assets/banner.png" width="654" height="176"
+          alt="Nightpulse Labs — Self-Hosted IT Ops and NOC Tools" class="np-header-banner max-w-full object-contain" />
+      </a>
+
+      <nav aria-label="Community and shop navigation" class="np-nav-right text-xs md:text-sm text-slate-300">
+        <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer"
+          class="hover:text-cyan-400 transition">Reddit</a>
+        <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer"
+          class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="https://nightpulselabs.gumroad.com" target="_blank" rel="noopener noreferrer"
+          class="np-bg-cyan font-semibold px-4 py-2 rounded-lg transition">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <div class="max-w-[1400px] mx-auto px-6 xl:px-14 py-10 space-y-8">
+      <div class="text-sm border-b border-slate-800 pb-4">
+        <a href="../index.html" class="text-cyan-400 hover:underline">← Back to overview</a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-8 space-y-6">
+          <div
+            class="inline-block px-2.5 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono">
+            v1.1.0 · Node.js + Docker · Self-Hosted
+          </div>
+          <h1 class="text-3xl font-bold text-slate-100">Entra ID & SSL Expiry Radar</h1>
+          <p class="text-base text-slate-300 leading-relaxed">
+            Never get blindsided by an expired Entra ID app secret, SAML certificate, or HTTPS cert again. One
+            lightweight local web dashboard with 60/30/14/7-day email &amp; Teams alerts across multiple tenants, plus
+            CSV and PDF export.
+          </p>
+
+          <!-- Product Screenshot -->
+          <figure class="np-card rounded-xl overflow-hidden shadow-2xl">
+            <img src="../assets/screenshots/entra-ssl-radar.png" width="1280" height="720"
+              alt="Entra ID and SSL Expiry Radar dark-mode self-hosted dashboard showing expiring app secrets and TLS certificates"
+              class="w-full block" />
+          </figure>
+
+          <!-- Highlights -->
+          <section class="space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">Highlights</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Multi-Tenant Entra ID</h3>
+                <p class="text-sm text-slate-300 mt-1">Watches App Secrets &amp; SAML certs via Read-Only Graph API.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Direct TLS Handshake</h3>
+                <p class="text-sm text-slate-300 mt-1">Checks internal &amp; external HTTPS endpoints without external
+                  APIs.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">60/30/14/7d Alerts</h3>
+                <p class="text-sm text-slate-300 mt-1">Automated SMTP &amp; Microsoft Teams webhook notifications.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Management Exports</h3>
+                <p class="text-sm text-slate-300 mt-1">1-click CSV, JSON &amp; print-ready PDF compliance exports.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- System Requirements & Security -->
+          <section class="np-card rounded-xl p-5 space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">System Requirements &amp; Security</h2>
+            <ul class="text-sm text-slate-300 space-y-1.5 leading-relaxed">
+              <li><strong class="text-slate-100">Runtime:</strong> Node.js 18+ (zero external <code
+                  class="text-cyan-300">npm</code> dependencies) or Docker / Docker Compose (non-root container).</li>
+              <li><strong class="text-slate-100">Supported OS:</strong> Windows, Linux, macOS, or Raspberry Pi (<code
+                  class="text-cyan-300">start.bat</code>, <code class="text-cyan-300">start.sh</code>, <code
+                  class="text-cyan-300">docker-compose.yml</code>).</li>
+              <li><strong class="text-slate-100">Permissions:</strong> Microsoft Graph read-only <code
+                  class="text-cyan-300">Application.Read.All</code> (supports Client Secret or RS256 certificate <code
+                  class="text-cyan-300">client_assertion</code> auth). Optional for SSL-only mode.</li>
+              <li><strong class="text-slate-100">Hardening:</strong> Binds to <code
+                  class="text-cyan-300">127.0.0.1:8740</code> by default, optional <code
+                  class="text-cyan-300">DASHBOARD_TOKEN</code>, SSRF-safe local <code
+                  class="text-cyan-300">config.json</code> targets, strict security headers, zero telemetry.</li>
+              <li><strong class="text-slate-100">Documentation:</strong> Includes bilingual EN &amp; DE User Manuals
+                (PDF + DOCX), built-in <code class="text-cyan-300">--diagnostics</code>, and demo mode (<code
+                  class="text-cyan-300">DEMO_MODE=true</code>).</li>
+            </ul>
+          </section>
+
+          <!-- Changelog -->
+          <section class="np-card rounded-xl p-5 space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">Changelog</h2>
+            <ul class="text-sm text-slate-300 space-y-2 leading-relaxed">
+              <li><span class="font-mono text-cyan-400">v1.1.0</span> <span class="text-slate-400">(2026-12-20)</span> —
+                Added on-demand Update &amp; Node.js Runtime Security Check button in Diagnostics (strictly
+                zero-telemetry, click-only).</li>
+              <li><span class="font-mono text-cyan-400">v1.0.0</span> <span class="text-slate-400">(2026-12-20)</span> —
+                Initial release: multi-tenant Entra ID &amp; SSL monitoring, 60/30/14/7-day Teams/Slack/Discord/SMTP
+                alerts, EN/DE UI, CSV/JSON/PDF audit exports, CLI modes (<code class="text-cyan-300">--dry-run</code>,
+                <code class="text-cyan-300">--once</code>, <code class="text-cyan-300">--fail-on-critical</code>).
+              </li>
+            </ul>
+          </section>
+
+          <!-- License -->
+          <section class="np-card rounded-xl p-5 space-y-2">
+            <h2 class="text-lg font-semibold text-slate-100">License &amp; Delivery</h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Single-organization perpetual license (personal or internal commercial use). Full readable source code is
+              included so you can inspect and customize it for your own infrastructure. Redistribution, resale, or
+              public re-hosting is not permitted. Sold as-is (self-service) with a 14-day fair refund guarantee. See <a
+                href="../terms.html" class="text-cyan-400 hover:underline">Terms &amp; License</a>.
+            </p>
+          </section>
+        </div>
+
+        <!-- Buy Box -->
+        <aside class="lg:col-span-4 np-sticky-aside np-card rounded-xl p-6 space-y-4">
+          <div class="flex items-baseline justify-between gap-2">
+            <span class="text-2xl font-bold text-slate-100">$29</span>
+            <span class="text-xs text-emerald-400 font-mono">One-time · Full Source</span>
+          </div>
+          <div class="space-y-2.5 text-sm">
+            <a href="https://nightpulselabs.gumroad.com/l/entra-ssl-expiry-radar" target="_blank"
+              rel="noopener noreferrer"
+              class="block w-full text-center np-bg-cyan font-semibold py-2.5 rounded-lg transition">Buy on Gumroad</a>
+            <a href="https://nightpulselab.itch.io/entra-ssl-expiry-radar" target="_blank" rel="noopener noreferrer"
+              class="block w-full text-center bg-slate-900 border border-slate-700 text-slate-200 py-2.5 rounded-lg hover:border-cyan-500/50 transition">Buy
+              on itch.io</a>
+          </div>
+          <ul class="text-sm text-slate-300 space-y-1.5 pt-3 border-t border-slate-800">
+            <li>✓ Full source code included</li>
+            <li>✓ Docker, Windows &amp; Linux ready</li>
+            <li>✓ Zero telemetry / 100% local</li>
+            <li>✓ 14-day fair refund guarantee</li>
+          </ul>
+          <div class="pt-3 border-t border-slate-800 text-sm space-y-2">
+            <div class="text-slate-300 font-medium">Preview User Manual (PDF)</div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <a href="../assets/manuals/entra-ssl-radar-manual-en.pdf" target="_blank" rel="noopener noreferrer"
+                class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Manual
+                (EN)</a>
+              <a href="../assets/manuals/entra-ssl-radar-handbuch-de.pdf" target="_blank" rel="noopener noreferrer"
+                class="px-3 py-1.5 rounded-md bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Handbuch
+                (DE)</a>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-800 text-sm">
+            <div class="text-slate-300">Want to test the free CLI first?</div>
+            <a href="https://github.com/nightpulselabs/ssl-expiry-check-cli" target="_blank" rel="noopener noreferrer"
+              class="text-cyan-400 font-mono text-xs mt-1 block hover:underline break-all">github.com/nightpulselabs/ssl-expiry-check-cli</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-[#070B12]">
+    <div
+      class="max-w-[1680px] mx-auto px-6 xl:px-14 py-6 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-4">
+      <div>© 2026 Nightpulse Labs · Switzerland · Zero Cookies · Zero Telemetry</div>
+      <div class="flex items-center gap-3">
+        <a href="../index.html" class="shrink-0" aria-label="Nightpulse Labs Home">
+          <img src="../assets/logo.jpg" width="400" height="400" alt="Nightpulse Labs logo"
+            class="np-footer-logo rounded-lg border border-cyan-500/30 object-cover" />
+        </a>
+        <div>© 2026 Nightpulse Labs · Switzerland · Zero Cookies · Zero Telemetry</div>
+      </div>
+      <div class="flex flex-wrap gap-5">
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+        <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer"
+          class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="https://x.com/NightpulseLabs" target="_blank" rel="noopener noreferrer"
+          class="hover:text-cyan-400 transition">X (@NightpulseLabs)</a>
+        <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer"
+          class="hover:text-cyan-400 transition">Reddit</a>
+        <a href="../privacy.html" class="hover:text-cyan-400 transition">Privacy</a>
+        <a href="../terms.html" class="hover:text-cyan-400 transition">Terms</a>
+        <a href="../imprint.html" class="hover:text-cyan-400 transition">Imprint</a>
+        <a href="mailto:info@nightpulselabs.com" class="hover:text-cyan-400 transition">info@nightpulselabs.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
