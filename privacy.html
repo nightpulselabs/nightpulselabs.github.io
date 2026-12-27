@@ -35,48 +35,93 @@
         <a href="index.html" class="text-cyan-400 hover:underline">← Back to overview</a>
       </div>
       <h1 class="text-3xl font-bold text-slate-100">Privacy Policy</h1>
-      <p class="text-xs font-mono text-slate-400">Last updated: December 2026 · Applicable to nightpulselabs.com &amp; Nightpulse Labs self-hosted tools</p>
+      <p class="text-xs font-mono text-slate-400">Last updated: December 2026 · Swiss FADP (revDSG) &amp; EU GDPR aligned</p>
 
-      <div class="np-card rounded-xl p-6 space-y-5 text-sm text-slate-300 leading-relaxed">
+      <div class="np-card rounded-xl p-6 space-y-6 text-sm text-slate-300 leading-relaxed">
         <section class="space-y-2">
-          <h2 class="text-base font-semibold text-slate-100">1. Zero Cookies, Zero Tracking, Zero Telemetry</h2>
+          <h2 class="text-base font-semibold text-slate-100">1. Controller &amp; Scope</h2>
           <p>
-            This website is a purely static informational site. It sets <strong>no cookies</strong>, runs <strong>no analytics or tracking scripts</strong>, loads <strong>no third-party CDNs or external fonts</strong>, and collects no personal profiling data.
+            This Privacy Policy explains how <strong>Nightpulse Labs</strong> (Switzerland · <a href="mailto:info@nightpulselabs.com" class="text-cyan-400 hover:underline">info@nightpulselabs.com</a>) handles data in connection with this website (<code class="text-cyan-300">nightpulselabs.com</code>), direct email inquiries, and our self-hosted software tools. We follow strict data minimization principles in line with the Swiss Federal Act on Data Protection (FADP / revDSG) and, where applicable, the EU General Data Protection Regulation (GDPR).
           </p>
         </section>
 
         <section class="space-y-2">
-          <h2 class="text-base font-semibold text-slate-100">2. Self-Hosted Software Privacy</h2>
+          <h2 class="text-base font-semibold text-slate-100">2. Zero Cookies, Zero Analytics, Zero External CDNs</h2>
           <p>
-            All Nightpulse Labs software products run 100% locally on your own infrastructure (Windows, Linux, macOS, Docker, Raspberry Pi, or browser). They contain zero background telemetry and no automatic phone-home calls. Optional update checks run strictly on explicit user click against our public release manifest (<code class="text-cyan-300">nightpulse-releases/versions.json</code>) without transmitting credentials, configuration, or personal data.
+            This website is a purely static informational site engineered for maximum privacy:
+          </p>
+          <ul class="space-y-1.5">
+            <li>• <strong>No cookies</strong> (neither essential nor marketing cookies — hence no cookie consent banner is required).</li>
+            <li>• <strong>No analytics or tracking scripts</strong> (no Google Analytics, Matomo, Meta Pixel, or behavioral fingerprinting).</li>
+            <li>• <strong>No third-party CDNs or external web fonts</strong> (all CSS, images, and PDF manuals are served directly from this domain).</li>
+            <li>• <strong>No contact forms or user accounts</strong> hosted on this website.</li>
+          </ul>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="text-base font-semibold text-slate-100">3. Static Website Hosting (GitHub Pages)</h2>
+          <p>
+            This website is hosted as a static site via <strong>GitHub Pages</strong> (GitHub, Inc., USA). When you access pages or download PDF manuals, GitHub's infrastructure automatically processes technically necessary connection metadata (such as your IP address, timestamp, requested URL, HTTP status code, and browser user agent) to deliver content securely, enforce HTTPS, and protect against abuse or DDoS attacks. Nightpulse Labs does not have access to individual visitor IP logs on GitHub Pages. For details, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">GitHub Privacy Statement</a>.
           </p>
         </section>
 
         <section class="space-y-2">
-          <h2 class="text-base font-semibold text-slate-100">3. External Platforms &amp; Checkout (Merchant of Record)</h2>
+          <h2 class="text-base font-semibold text-slate-100">4. Self-Hosted Software Privacy (Zero Telemetry)</h2>
           <p>
-            Purchases, payment processing, invoicing, and VAT/sales tax handling are carried out exclusively by external marketplaces — <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Gumroad</a> or <a href="https://itch.io/docs/legal/privacy-policy" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">itch.io</a> — acting as Merchant of Record. When you follow a link to Gumroad, itch.io, GitHub, X, or Reddit, the respective provider's privacy policy applies.
+            All Nightpulse Labs software products are designed to run <strong>100% locally</strong> on your own infrastructure (Windows, Linux, macOS, Docker, Raspberry Pi, or Chromium-based browsers):
+          </p>
+          <ul class="space-y-1.5">
+            <li>• <strong>Zero background telemetry:</strong> Our tools never collect usage metrics, crash reports, hostnames, tenant IDs, or inventory lists.</li>
+            <li>• <strong>Explicit outbound targets only:</strong> Network requests occur solely to targets you explicitly configure (e.g. Microsoft Graph, NIST NVD, your own TLS endpoints, or your SMTP/webhook channels).</li>
+            <li>• <strong>Optional on-demand update check:</strong> Only when you explicitly click <em>"Check for Updates"</em> or run <code class="text-cyan-300">--check-updates</code> does a tool perform a read-only GET request to our public release manifest (<code class="text-cyan-300">raw.githubusercontent.com/nightpulselabs/nightpulse-releases/main/versions.json</code>). No credentials, configuration data, or personal identifiers are transmitted.</li>
+          </ul>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="text-base font-semibold text-slate-100">5. External Storefronts &amp; Links (Merchant of Record)</h2>
+          <p>
+            Purchases, payment processing, VAT/sales tax handling, and official invoices are handled exclusively by external marketplaces acting as independent data controllers and <strong>Merchant of Record</strong>:
+          </p>
+          <ul class="space-y-1.5">
+            <li>• <strong>Gumroad:</strong> <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">gumroad.com/privacy</a></li>
+            <li>• <strong>itch.io:</strong> <a href="https://itch.io/docs/legal/privacy-policy" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">itch.io/docs/legal/privacy-policy</a></li>
+          </ul>
+          <p>
+            When you follow outbound links to Gumroad, itch.io, GitHub, X, or Reddit, you leave this website and the respective provider's privacy policy applies.
           </p>
         </section>
 
         <section class="space-y-2">
-          <h2 class="text-base font-semibold text-slate-100">4. Hosting &amp; Server Logs</h2>
+          <h2 class="text-base font-semibold text-slate-100">6. Email Communication &amp; Retention (Switzerland)</h2>
           <p>
-            When accessing this website, the static hosting provider may temporarily process standard technical request metadata (such as IP address, timestamp, requested URL, and user agent) solely to deliver the page securely and prevent abuse.
+            If you email us at <a href="mailto:info@nightpulselabs.com" class="text-cyan-400 hover:underline">info@nightpulselabs.com</a>, <a href="mailto:support@nightpulselabs.com" class="text-cyan-400 hover:underline">support@nightpulselabs.com</a>, or <a href="mailto:security@nightpulselabs.com" class="text-cyan-400 hover:underline">security@nightpulselabs.com</a>, your message and sender address are processed via our Swiss email provider <strong>Infomaniak Network SA (Switzerland)</strong> solely to answer your inquiry, process a 14-day refund request, or address a security report.
+          </p>
+          <p>
+            We never sell, rent, or use your email address for newsletters or marketing. Correspondence is deleted once it is no longer required for its purpose, subject to statutory Swiss commercial retention periods where applicable.
           </p>
         </section>
 
         <section class="space-y-2">
-          <h2 class="text-base font-semibold text-slate-100">5. Email Communication</h2>
+          <h2 class="text-base font-semibold text-slate-100">7. Technical &amp; Organizational Security</h2>
           <p>
-            If you contact us via <a href="mailto:info@nightpulselabs.com" class="text-cyan-400 hover:underline">info@nightpulselabs.com</a> or <a href="mailto:support@nightpulselabs.com" class="text-cyan-400 hover:underline">support@nightpulselabs.com</a> (hosted on Infomaniak in Switzerland), your message is used solely to handle your inquiry or refund request and is never shared with third parties or used for marketing.
+            This website enforces HTTPS/TLS encryption for all connections. Our domain infrastructure is protected with DNSSEC, strict SPF (<code class="text-cyan-300">-all</code>), DKIM signing, and DMARC (<code class="text-cyan-300">p=reject</code>) to prevent spoofing and protect email communications.
           </p>
         </section>
 
         <section class="space-y-2">
-          <h2 class="text-base font-semibold text-slate-100">6. Your Rights (Swiss FADP / GDPR)</h2>
+          <h2 class="text-base font-semibold text-slate-100">8. Your Data Protection Rights</h2>
           <p>
-            You have the right to request information about, correction of, or deletion of any personal correspondence stored with us at any time by emailing <a href="mailto:info@nightpulselabs.com" class="text-cyan-400 hover:underline">info@nightpulselabs.com</a>.
+            Under the Swiss FADP (revDSG) and, where applicable, the EU GDPR, you have the right to request access to, rectification of, deletion of, or restriction of processing of any personal data we hold about you (such as email correspondence), as well as the right to data portability and to lodge a complaint with the competent supervisory authority (in Switzerland: Federal Data Protection and Information Commissioner, FDPIC / EDÖB).
+          </p>
+          <p>
+            To exercise any of these rights, simply email <a href="mailto:info@nightpulselabs.com" class="text-cyan-400 hover:underline">info@nightpulselabs.com</a>.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="text-base font-semibold text-slate-100">9. Changes to this Policy</h2>
+          <p>
+            We may update this Privacy Policy if our technical setup or applicable legal requirements change. The current version published on this page applies.
           </p>
         </section>
       </div>
