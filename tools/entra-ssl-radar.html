@@ -100,9 +100,10 @@
               <li><strong class="text-slate-100">Supported OS:</strong> Windows, Linux, macOS, or Raspberry Pi (<code
                   class="text-cyan-300">start.bat</code>, <code class="text-cyan-300">start.sh</code>, <code
                   class="text-cyan-300">docker-compose.yml</code>).</li>
-              <li><strong class="text-slate-100">Permissions:</strong> Microsoft Graph read-only <code
+              <li><strong class="text-slate-100">Permissions (Read-Only by Design):</strong> Microsoft Graph read-only <code
                   class="text-cyan-300">Application.Read.All</code> (supports Client Secret or RS256 certificate <code
-                  class="text-cyan-300">client_assertion</code> auth). Optional for SSL-only mode.</li>
+                  class="text-cyan-300">client_assertion</code> auth). Executes strictly read-only <code
+                  class="text-cyan-300">GET</code> queries — zero write, modify, or delete calls against your tenant, even if broader permissions were accidentally granted. Optional for SSL-only mode.</li>
               <li><strong class="text-slate-100">Hardening:</strong> Binds to <code
                   class="text-cyan-300">127.0.0.1:8740</code> by default, optional <code
                   class="text-cyan-300">DASHBOARD_TOKEN</code>, SSRF-safe local <code
