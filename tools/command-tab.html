@@ -51,12 +51,12 @@
         <div class="lg:col-span-8 space-y-6">
           <div
             class="inline-block px-2.5 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono">
-            v1.1.0 · Chrome · Edge · Brave · Local-First
+            v1.2.0 · Chrome · Edge · Brave · Local-First
           </div>
           <h1 class="text-3xl font-bold text-slate-100">Nightpulse Command Tab</h1>
           <p class="text-base text-slate-300 leading-relaxed">
-            Local-first new-tab command center with app tiles, custom themes, and searchable IndexedDB notes. Zero cloud
-            accounts, zero tracking.
+            Local-first new-tab command center with app tiles, custom themes, searchable IndexedDB notes, and built-in
+            Obsidian &amp; Notion note sync. Zero cloud accounts, zero tracking.
           </p>
 
           <!-- Product Screenshot -->
@@ -83,8 +83,9 @@
                 <p class="text-sm text-slate-300 mt-1">Keep local notes stored directly in your browser's IndexedDB.</p>
               </div>
               <div class="np-card rounded-lg p-4">
-                <h3 class="text-sm font-semibold text-slate-100">Zero Cloud Accounts</h3>
-                <p class="text-sm text-slate-300 mt-1">100% local-first in Chrome, Edge, and Brave with zero tracking.
+                <h3 class="text-sm font-semibold text-slate-100">Obsidian &amp; Notion Sync</h3>
+                <p class="text-sm text-slate-300 mt-1">100% local Markdown + PNG export/import for Obsidian vaults, plus
+                  optional Notion database sync.
                 </p>
               </div>
             </div>
@@ -103,8 +104,9 @@
               </li>
               <li><strong class="text-slate-100">Storage &amp; Privacy:</strong> 100% local in browser <code
                   class="text-cyan-300">IndexedDB</code> &amp; <code class="text-cyan-300">localStorage</code>
-                (including <code class="text-cyan-300">Ctrl+V</code> screenshot paste in notes). Zero cloud accounts,
-                zero external requests, zero telemetry.</li>
+                (including <code class="text-cyan-300">Ctrl+V</code> screenshot paste in notes). Optional Obsidian sync
+                writes directly to your local vault folder; optional Notion sync uses <code
+                  class="text-cyan-300">optional_host_permissions</code> and is only requested if enabled.</li>
               <li><strong class="text-slate-100">Documentation:</strong> Includes bilingual EN &amp; DE User Manuals
                 (PDF + DOCX) and JSON backup/restore.</li>
             </ul>
@@ -114,6 +116,9 @@
           <section class="np-card rounded-xl p-5 space-y-3">
             <h2 class="text-lg font-semibold text-slate-100">Changelog</h2>
             <ul class="text-sm text-slate-300 space-y-2 leading-relaxed">
+              <li><span class="font-mono text-cyan-400">v1.2.0</span> <span class="text-slate-400">(2026-12-27)</span> —
+                Added local Obsidian vault sync (`.md` + PNG screenshots in `assets/`, auto-sync &amp; import) and
+                optional Notion database sync (`optional_host_permissions`, strictly opt-in).</li>
               <li><span class="font-mono text-cyan-400">v1.1.0</span> <span class="text-slate-400">(2026-12-20)</span> —
                 Added on-demand Update Check button in Settings (zero telemetry, click-only).</li>
               <li><span class="font-mono text-cyan-400">v1.0.0</span> <span class="text-slate-400">(2026-12-18)</span> —
