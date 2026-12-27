@@ -99,8 +99,9 @@
               <li><strong class="text-slate-100">Supported OS:</strong> Windows (<code
                   class="text-cyan-300">start.bat</code>), Linux / macOS (<code class="text-cyan-300">start.sh</code>),
                 Raspberry Pi, or Docker.</li>
-              <li><strong class="text-slate-100">Permissions:</strong> Microsoft Graph read-only <code
-                  class="text-cyan-300">ServiceHealth.Read.All</code> (App Registration in Entra ID).</li>
+              <li><strong class="text-slate-100">Permissions (Read-Only by Design):</strong> Microsoft Graph read-only <code
+                  class="text-cyan-300">ServiceHealth.Read.All</code> (App Registration in Entra ID). Executes strictly read-only <code
+                  class="text-cyan-300">GET</code> queries — zero write, modify, or delete calls against your tenant, even if broader permissions were accidentally granted.</li>
               <li><strong class="text-slate-100">Hardening:</strong> Secrets strictly in <code
                   class="text-cyan-300">.env</code>, HTML sanitization &amp; XSS escaping for Graph incident posts,
                 local browser timezone, built-in <code class="text-cyan-300">npm run check</code> with AADSTS error
