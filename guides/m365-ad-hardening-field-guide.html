@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M365 &amp; AD Hardening Field Guide (EN + DE) — Nightpulse Labs</title>
+  <meta name="description" content="No-fluff operational hardening guide for Entra ID Conditional Access, Exchange Mail-DNS, Active Directory Tier-0 &amp; Hybrid Identity with 40 controls, top 25 audit fixes &amp; 4 PowerShell scripts." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <meta property="og:title" content="M365 &amp; AD Hardening Field Guide (EN + DE) — Nightpulse Labs" />
+  <meta property="og:description" content="Bilingual EN + DE hardening blueprint with 10 Conditional Access policies, Mail-DNS enforcement, AD Tier-0 fixes, 40-control CSV &amp; 4 PowerShell scripts. $29 Standard / $79 MSP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://nightpulselabs.com/assets/screenshots/m365-ad-hardening-field-guide.png" />
+  <link rel="canonical" href="https://nightpulselabs.com/guides/m365-ad-hardening-field-guide.html" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="np-surface antialiased min-h-screen flex flex-col">
+  <header class="border-b border-slate-800/80 bg-[#070B12]/95 sticky top-0 z-20 backdrop-blur">
+    <div class="max-w-[1680px] mx-auto px-4 sm:px-6 xl:px-14 py-2.5 np-header-grid">
+      <nav aria-label="Primary navigation" class="np-nav-left text-xs md:text-sm text-slate-300">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../index.html#guides" class="text-cyan-400 font-semibold transition">Guides &amp; Templates</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+      </nav>
+      <a href="../index.html" class="np-header-brand shrink-0" aria-label="Nightpulse Labs Home">
+        <img src="../assets/banner.png" width="654" height="176" alt="Nightpulse Labs — Self-Hosted IT Ops and NOC Tools" class="np-header-banner max-w-full object-contain" />
+      </a>
+      <nav aria-label="Community and shop navigation" class="np-nav-right text-xs md:text-sm text-slate-300">
+        <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Reddit</a>
+        <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="https://nightpulselabs.gumroad.com" target="_blank" rel="noopener noreferrer" class="np-bg-cyan font-semibold px-4 py-2 rounded-lg transition">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <div class="max-w-[1400px] mx-auto px-6 xl:px-14 py-10 space-y-8">
+      <div class="text-sm border-b border-slate-800 pb-4">
+        <a href="../index.html#guides" class="text-cyan-400 hover:underline">← Back to Guides &amp; Templates</a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded bg-cyan-400 text-[#070B12] text-xs font-mono font-bold">NEW · FIELD GUIDE</span>
+            <span class="px-2.5 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono">v1.0.0 · PDF + DOCX + Obsidian + 4 PowerShell Scripts · EN + DE</span>
+          </div>
+          <h1 class="text-3xl font-bold text-slate-100">M365 &amp; AD Hardening Field Guide (EN + DE)</h1>
+          <p class="text-base text-slate-300 leading-relaxed">
+            A practical, zero-fluff operational blueprint for hardening <strong>Microsoft 365 / Entra ID</strong>, <strong>Exchange Online</strong>, <strong>On-Premises Active Directory</strong>, and <strong>Hybrid Identity</strong> without locking out users. Built as the direct remediation companion to our <em>AD &amp; Entra Identity Health Check</em> — complete with 40 mapped hardening controls, top 25 audit finding fixes, and 4 documented PowerShell scripts.
+          </p>
+
+          <figure class="np-card rounded-xl overflow-hidden shadow-2xl border border-cyan-500/30">
+            <img src="../assets/screenshots/m365-ad-hardening-field-guide.png" width="1280" height="720" alt="M365 and AD Hardening Field Guide overview" class="w-full block" />
+          </figure>
+
+          <section class="space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">What Is Included (16 EN/DE Docs + 4 PowerShell Scripts + 40-Control CSV)</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">01–02 · Entra ID CA &amp; Admin Tiering</h3>
+                <p class="text-sm text-slate-300 mt-1">Two-account Break-Glass design, 10 production Conditional Access policies (CA001–CA010), Report-Only rollout, cloud-only unlicensed admins, and OAuth consent lockdown.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">03 · Exchange Online &amp; Mail-DNS</h3>
+                <p class="text-sm text-slate-300 mt-1">SPF (<code class="text-cyan-300">-all</code>), 2048-bit DKIM, phased DMARC (<code class="text-cyan-300">p=none</code> → <code class="text-cyan-300">p=reject</code>), parked domain locks, external auto-forwarding block &amp; Shared Mailbox sign-in block.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">04–05 · AD Tier-0 &amp; Hybrid Identity</h3>
+                <p class="text-sm text-slate-300 mt-1">Protected Users, Kerberoasting/AS-REP/delegation fixes, SMBv1 removal, LDAP Signing (Event ID 2889 rollout), Windows LAPS, Entra Connect isolation &amp; <code class="text-cyan-300">AZUREADSSOACC</code> rotation.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">06–07 · Top 25 Fixes, 40 Controls &amp; PS1</h3>
+                <p class="text-sm text-slate-300 mt-1">Direct audit-to-fix lookup table, NIS2/ISO-27001/CH-revDSG checklist (<code class="text-cyan-300">Hardening-Tracker.csv</code>), 3 strictly Read-Only verification scripts &amp; 1 <code class="text-cyan-300">-WhatIf</code> remediation template.</p>
+              </div>
+            </div>
+          </section>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <figure class="np-card rounded-xl overflow-hidden border border-slate-800">
+              <img src="../assets/screenshots/m365-ad-hardening-modules.png" width="1280" height="720" alt="6 core hardening modules and PowerShell commands" class="w-full block" />
+            </figure>
+            <figure class="np-card rounded-xl overflow-hidden border border-slate-800">
+              <img src="../assets/screenshots/m365-ad-hardening-remediation.png" width="1280" height="720" alt="Top 25 audit finding remediation table and formats" class="w-full block" />
+            </figure>
+          </div>
+
+          <section class="np-card rounded-xl p-5 space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">Editions: Standard ($29) vs. MSP White-Label ($79)</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-300">
+              <div class="bg-[#070B12] border border-slate-800 rounded-lg p-4 space-y-1.5">
+                <div class="font-semibold text-slate-100">Standard Edition — $29</div>
+                <div>• Single organization perpetual license</div>
+                <div>• 16 EN + DE PDFs &amp; DOCXs, Obsidian Vault, 4 PS1 scripts &amp; CSV</div>
+                <div>• 100% offline, zero telemetry, zero subscriptions</div>
+              </div>
+              <div class="bg-[#070B12] border border-cyan-500/30 rounded-lg p-4 space-y-1.5">
+                <div class="font-semibold text-cyan-400">MSP White-Label Edition — $79</div>
+                <div>• <strong>Unlimited managed client deployments</strong> (commercial license)</div>
+                <div>• <strong>100% unbranded</strong> PDFs, DOCXs &amp; Obsidian Vault</div>
+                <div>• Includes <code class="text-cyan-300">00-MSP-WHITE-LABEL-GUIDE</code> for QBR deliverables</div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
+          <div class="np-card rounded-xl p-6 space-y-4 border-cyan-500/30">
+            <div>
+              <div class="text-xs font-mono text-cyan-400 uppercase">One-Time Purchase · Zero Subscriptions</div>
+              <div class="mt-1 flex items-baseline gap-2">
+                <span class="text-3xl font-bold text-slate-100">$29</span>
+                <span class="text-xs text-slate-400 font-mono">Standard · $79 MSP White-Label</span>
+              </div>
+            </div>
+            <div class="space-y-2.5 text-sm">
+              <a href="https://nightpulselabs.gumroad.com/l/m365-ad-hardening-field-guide" target="_blank" rel="noopener noreferrer" class="block text-center np-bg-cyan font-semibold px-4 py-3 rounded-lg transition">Buy on Gumroad ($29 / $79 MSP)</a>
+              <a href="https://nightpulselab.itch.io/m365-ad-hardening-field-guide" target="_blank" rel="noopener noreferrer" class="block text-center bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium px-4 py-2.5 rounded-lg transition">Buy on itch.io ($29 Standard)</a>
+            </div>
+            <div class="pt-3 border-t border-slate-800 space-y-2 text-xs">
+              <div class="text-slate-400 font-semibold">Free Rollout Guide Preview (PDF)</div>
+              <div class="flex gap-2">
+                <a href="../assets/manuals/m365-ad-hardening-field-guide-preview-en.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Preview EN</a>
+                <a href="../assets/manuals/m365-ad-hardening-field-guide-vorschau-de.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Vorschau DE</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="np-card rounded-xl p-5 space-y-3 border-slate-800">
+            <div class="text-xs font-mono text-cyan-400 uppercase">Security &amp; Zero-Support</div>
+            <p class="text-xs text-slate-300 leading-relaxed">All 3 verification scripts are strictly read-only (<code class="text-cyan-300">Get-*</code> / <code class="text-cyan-300">Resolve-DnsName</code>); the remediation template exits immediately without changes unless commands are copied intentionally. Sold As-Is with 14-day fair refund.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-[#070B12]">
+    <div class="max-w-[1680px] mx-auto px-6 xl:px-14 py-6 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-4">
+      <div>© 2027 Nightpulse Labs · Switzerland · Zero Cookies · Zero Telemetry</div>
+      <div class="flex flex-wrap gap-5">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+        <a href="../privacy.html" class="hover:text-cyan-400 transition">Privacy</a>
+        <a href="../terms.html" class="hover:text-cyan-400 transition">Terms</a>
+        <a href="mailto:info@nightpulselabs.com" class="hover:text-cyan-400 transition">info@nightpulselabs.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
