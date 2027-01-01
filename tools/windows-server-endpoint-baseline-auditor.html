@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows Server &amp; Endpoint Security Baseline &amp; Asset Auditor — Nightpulse Labs</title>
+  <meta name="description" content="100% Read-Only, agentless Windows Server &amp; Endpoint Security Baseline Auditor with integrated Mini-ITAM Asset Inventory, 16 CIS/NIS2/BSI checks, native GUI, Auto-PDF &amp; WinRM Fleet Scan." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <meta property="og:title" content="Windows Server &amp; Endpoint Security Baseline &amp; Asset Auditor — Nightpulse Labs" />
+  <meta property="og:description" content="16 CIS / EU NIS2 / BSI checks + full Mini-ITAM hardware, OS EOL, patch &amp; server-role inventory. $79 Standard / $249 MSP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://nightpulselabs.com/assets/screenshots/windows-server-endpoint-baseline-auditor.png" />
+  <link rel="canonical" href="https://nightpulselabs.com/tools/windows-server-endpoint-baseline-auditor.html" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="np-surface antialiased min-h-screen flex flex-col">
+  <header class="border-b border-slate-800/80 bg-[#070B12]/95 sticky top-0 z-20 backdrop-blur">
+    <div class="max-w-[1680px] mx-auto px-4 sm:px-6 xl:px-14 py-2.5 np-header-grid">
+      <nav aria-label="Primary navigation" class="np-nav-left text-xs md:text-sm text-slate-300">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../index.html#guides" class="hover:text-cyan-400 transition">Guides &amp; Templates</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+      </nav>
+      <a href="../index.html" class="np-header-brand shrink-0" aria-label="Nightpulse Labs Home">
+        <img src="../assets/banner.png" width="654" height="176" alt="Nightpulse Labs — Self-Hosted IT Ops and NOC Tools" class="np-header-banner max-w-full object-contain" />
+      </a>
+      <nav aria-label="Community and shop navigation" class="np-nav-right text-xs md:text-sm text-slate-300">
+        <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Reddit</a>
+        <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="https://nightpulselabs.gumroad.com" target="_blank" rel="noopener noreferrer" class="np-bg-cyan font-semibold px-4 py-2 rounded-lg transition">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <div class="max-w-[1400px] mx-auto px-6 xl:px-14 py-10 space-y-8">
+      <div class="text-sm border-b border-slate-800 pb-4">
+        <a href="../index.html#tools" class="text-cyan-400 hover:underline">← Back to Self-Hosted Pro Tools</a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded bg-cyan-400 text-[#070B12] text-xs font-mono font-bold">NEW FLAGSHIP #7</span>
+            <span class="px-2.5 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono">v1.0.2 · Agentless WinRM · Mini-ITAM · 16 CIS / NIS2 / BSI Checks</span>
+          </div>
+          <h1 class="text-3xl font-bold text-slate-100">Windows Server &amp; Endpoint Security Baseline &amp; Asset Auditor</h1>
+          <p class="text-base text-slate-300 leading-relaxed">
+            Audit your Windows Server and endpoint fleet without installing a single agent. Combines <strong>16 strictly read-only CIS / EU NIS2 / BSI security baseline checks</strong> with an <strong>integrated Mini-ITAM Asset Inventory</strong> (Hardware, Serial, VM vs. Bare Metal, OS EOL warnings, CPU/RAM/Disk, Uptime, Patch Age &amp; Server Roles) — exporting interactive EN/DE HTML dashboards, automatic A4 PDFs, and Excel-ready CSVs.
+          </p>
+
+          <figure class="np-card rounded-xl overflow-hidden shadow-2xl border border-cyan-500/30">
+            <img src="../assets/screenshots/windows-server-endpoint-baseline-auditor.png" width="1280" height="720" alt="Windows Server and Endpoint Security Baseline Auditor overview" class="w-full block" />
+          </figure>
+
+          <section class="space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">Mini-ITAM + 16 CIS / NIS2 / BSI Controls</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Integrated Mini-ITAM (<code class="text-cyan-300">asset-inventory.csv</code>)</h3>
+                <p class="text-sm text-slate-300 mt-1">Captures Hostname, Roles (AD/DNS/DHCP/IIS/SQL/Hyper-V), Model, Serial, OS &amp; Build (with EOL flag), CPU/RAM, C: Free %, Uptime, Last Hotfix &amp; Pending Reboot.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Auth, Protocols &amp; Hardening (<code class="text-cyan-300">S01–S09</code>)</h3>
+                <p class="text-sm text-slate-300 mt-1">Audits Local Admins, Guest account, Windows LAPS, NTLMv1/LM (<code class="text-cyan-300">LmCompatibilityLevel=5</code>), LSA <code class="text-cyan-300">RunAsPPL</code>, SMBv1, SMB Signing, RDP NLA &amp; Legacy TLS 1.0/1.1.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Encryption, AV, Firewall &amp; Logging (<code class="text-cyan-300">S10–S16</code>)</h3>
+                <p class="text-sm text-slate-300 mt-1">Checks BitLocker, Defender/AV health &amp; signature age, all 3 Windows Firewall profiles, UEFI Secure Boot, PowerShell ScriptBlock Logging, Event Log size &amp; Patch Recency.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Native GUI + WinRM Fleet + MSP Batch</h3>
+                <p class="text-sm text-slate-300 mt-1">Zero external PowerShell modules required. Run Demo, Local Live Scan, or Multi-Host WinRM Fleet Scans — plus MSP Multi-Client Batch Runner with consolidated Portfolio CSV.</p>
+              </div>
+            </div>
+          </section>
+
+          <figure class="np-card rounded-xl overflow-hidden border border-slate-800">
+            <img src="../assets/screenshots/windows-server-endpoint-baseline-report.png" width="1280" height="720" alt="Mini-ITAM asset table and CIS/NIS2 security baseline dashboard" class="w-full block" />
+          </figure>
+
+          <section class="np-card rounded-xl p-5 space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">Editions: Standard ($79) vs. MSP ($249)</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-300">
+              <div class="bg-[#070B12] border border-slate-800 rounded-lg p-4 space-y-1.5">
+                <div class="font-semibold text-slate-100">Standard Edition — $79</div>
+                <div>• Single organization perpetual license</div>
+                <div>• Local + Multi-Host WinRM scans, custom logo &amp; EN/DE manuals</div>
+                <div>• HTML + Auto-PDF + Mini-ITAM CSV + Findings CSV + JSON Diff</div>
+              </div>
+              <div class="bg-[#070B12] border border-cyan-500/30 rounded-lg p-4 space-y-1.5">
+                <div class="font-semibold text-cyan-400">MSP Edition — $249</div>
+                <div>• <strong>Unlimited managed client networks</strong> (commercial license)</div>
+                <div>• Full white-label branding (<code class="text-cyan-300">branding.json</code>)</div>
+                <div>• Includes <code class="text-cyan-300">Invoke-MultiClientBaselineAudit.ps1</code> + Portfolio CSV</div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
+          <div class="np-card rounded-xl p-6 space-y-4 border-cyan-500/30">
+            <div>
+              <div class="text-xs font-mono text-cyan-400 uppercase">One-Time Purchase · Full Source Code</div>
+              <div class="mt-1 flex items-baseline gap-2">
+                <span class="text-3xl font-bold text-slate-100">$79</span>
+                <span class="text-xs text-slate-400 font-mono">Standard · $249 MSP</span>
+              </div>
+            </div>
+            <div class="space-y-2.5 text-sm">
+              <a href="https://nightpulselabs.gumroad.com/l/windows-server-endpoint-baseline-auditor" target="_blank" rel="noopener noreferrer" class="block text-center np-bg-cyan font-semibold px-4 py-3 rounded-lg transition">Buy on Gumroad ($79 / $249 MSP)</a>
+              <a href="https://nightpulselab.itch.io/windows-server-endpoint-baseline-auditor" target="_blank" rel="noopener noreferrer" class="block text-center bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium px-4 py-2.5 rounded-lg transition">Buy on itch.io ($79 Standard)</a>
+            </div>
+            <div class="pt-3 border-t border-slate-800 space-y-2 text-xs">
+              <div class="text-slate-400 font-semibold">Inspect Complete User Manuals (PDF)</div>
+              <div class="flex gap-2">
+                <a href="../assets/manuals/windows-server-endpoint-baseline-auditor-manual-en.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Manual EN</a>
+                <a href="../assets/manuals/windows-server-endpoint-baseline-auditor-handbuch-de.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Handbuch DE</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="np-card rounded-xl p-5 space-y-3 border-slate-800">
+            <div class="text-xs font-mono text-cyan-400 uppercase">Security &amp; Read-Only Guarantee</div>
+            <p class="text-xs text-slate-300 leading-relaxed">100% strictly read-only CIM/WMI &amp; Registry probes — zero agents, zero telemetry, zero external dependencies, XSS-encoded HTML. Sold As-Is with 14-day fair refund.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-[#070B12]">
+    <div class="max-w-[1680px] mx-auto px-6 xl:px-14 py-6 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-4">
+      <div>© 2027 Nightpulse Labs · Switzerland · Zero Cookies · Zero Telemetry</div>
+      <div class="flex flex-wrap gap-5">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+        <a href="../privacy.html" class="hover:text-cyan-400 transition">Privacy</a>
+        <a href="../terms.html" class="hover:text-cyan-400 transition">Terms</a>
+        <a href="mailto:info@nightpulselabs.com" class="hover:text-cyan-400 transition">info@nightpulselabs.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
