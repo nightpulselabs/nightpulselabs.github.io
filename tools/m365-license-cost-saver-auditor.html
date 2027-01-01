@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M365 License &amp; Cost-Saver Auditor — Nightpulse Labs</title>
+  <meta name="description" content="100% Read-Only Microsoft 365 license waste &amp; ROI auditor with native Windows GUI, USD/EUR/CHF pricing, EN/DE HTML dashboard, automatic A4 PDF, CSV exports &amp; MSP multi-tenant batch runner." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <meta property="og:title" content="M365 License &amp; Cost-Saver Auditor — Nightpulse Labs" />
+  <meta property="og:description" content="Find disabled users, inactive E3/E5/Copilot seats, idle pools &amp; duplicate add-ons in minutes. $79 Standard / $249 MSP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://nightpulselabs.com/assets/screenshots/m365-license-cost-saver-auditor.png" />
+  <link rel="canonical" href="https://nightpulselabs.com/tools/m365-license-cost-saver-auditor.html" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="np-surface antialiased min-h-screen flex flex-col">
+  <header class="border-b border-slate-800/80 bg-[#070B12]/95 sticky top-0 z-20 backdrop-blur">
+    <div class="max-w-[1680px] mx-auto px-4 sm:px-6 xl:px-14 py-2.5 np-header-grid">
+      <nav aria-label="Primary navigation" class="np-nav-left text-xs md:text-sm text-slate-300">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../index.html#guides" class="hover:text-cyan-400 transition">Guides &amp; Templates</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+      </nav>
+      <a href="../index.html" class="np-header-brand shrink-0" aria-label="Nightpulse Labs Home">
+        <img src="../assets/banner.png" width="654" height="176" alt="Nightpulse Labs — Self-Hosted IT Ops and NOC Tools" class="np-header-banner max-w-full object-contain" />
+      </a>
+      <nav aria-label="Community and shop navigation" class="np-nav-right text-xs md:text-sm text-slate-300">
+        <a href="https://www.reddit.com/user/Nightpulse_Labs/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Reddit</a>
+        <a href="https://github.com/nightpulselabs" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="https://nightpulselabs.gumroad.com" target="_blank" rel="noopener noreferrer" class="np-bg-cyan font-semibold px-4 py-2 rounded-lg transition">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <div class="max-w-[1400px] mx-auto px-6 xl:px-14 py-10 space-y-8">
+      <div class="text-sm border-b border-slate-800 pb-4">
+        <a href="../index.html#tools" class="text-cyan-400 hover:underline">← Back to Self-Hosted Pro Tools</a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded bg-cyan-400 text-[#070B12] text-xs font-mono font-bold">NEW FLAGSHIP</span>
+            <span class="px-2.5 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono">v1.0.0 · PowerShell 5.1/7 · Native GUI · 100% Read-Only · USD / EUR / CHF</span>
+          </div>
+          <h1 class="text-3xl font-bold text-slate-100">M365 License &amp; Cost-Saver Auditor</h1>
+          <p class="text-base text-slate-300 leading-relaxed">
+            Pinpoint wasted Microsoft 365 spend in minutes with zero cloud lock-in. Runs 100% read-only against Microsoft Graph to uncover disabled users holding paid seats, inactive E3/E5/Copilot licenses, idle unassigned pools, overlapping add-ons, and downgrade candidates — outputting exact monthly &amp; annual ROI in <strong>USD, EUR, or CHF</strong> as an interactive EN/DE HTML dashboard, automatic A4 Management PDF, and Excel CSVs.
+          </p>
+
+          <figure class="np-card rounded-xl overflow-hidden shadow-2xl border border-cyan-500/30">
+            <img src="../assets/screenshots/m365-license-cost-saver-auditor.png" width="1280" height="720" alt="M365 License and Cost-Saver Auditor overview" class="w-full block" />
+          </figure>
+
+          <section class="space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">10 Automated Cost-Savings Checks + Executive Outputs</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Disabled, Inactive &amp; Never-Signed-In</h3>
+                <p class="text-sm text-slate-300 mt-1">Flags blocked accounts still consuming paid seats (<code class="text-cyan-300">C01</code>), users inactive &gt;60/90/120d (<code class="text-cyan-300">C02</code>), and provisioned accounts that never logged in (<code class="text-cyan-300">C05</code>).</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Idle Pools, Overlaps &amp; Premium Add-Ons</h3>
+                <p class="text-sm text-slate-300 mt-1">Detects unassigned paid pool seats (<code class="text-cyan-300">C03</code>), redundant standalone add-ons (<code class="text-cyan-300">C04</code>), unused Copilot / Visio / Project seats (<code class="text-cyan-300">C06</code>), and E5 downgrade candidates (<code class="text-cyan-300">C08</code>).</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">Native GUI + Custom EA/CSP Pricing</h3>
+                <p class="text-sm text-slate-300 mt-1">Double-click <code class="text-cyan-300">start.bat</code> for the dark-mode WPF GUI with Demo Mode, custom <code class="text-cyan-300">pricing.json</code>, custom company logo branding &amp; Before/After ROI Diff.</p>
+              </div>
+              <div class="np-card rounded-lg p-4">
+                <h3 class="text-sm font-semibold text-slate-100">MSP Multi-Tenant Batch Runner</h3>
+                <p class="text-sm text-slate-300 mt-1">MSP Edition audits unlimited client tenants via App-Only certificate auth and builds a consolidated <code class="text-cyan-300">msp-portfolio-savings.csv</code> for QBRs.</p>
+              </div>
+            </div>
+          </section>
+
+          <figure class="np-card rounded-xl overflow-hidden border border-slate-800">
+            <img src="../assets/screenshots/m365-license-cost-saver-report.png" width="1280" height="720" alt="Interactive HTML management dashboard and Before/After ROI diff" class="w-full block" />
+          </figure>
+
+          <section class="np-card rounded-xl p-5 space-y-3">
+            <h2 class="text-lg font-semibold text-slate-100">Editions: Standard ($79) vs. MSP ($249)</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-300">
+              <div class="bg-[#070B12] border border-slate-800 rounded-lg p-4 space-y-1.5">
+                <div class="font-semibold text-slate-100">Standard Edition — $79</div>
+                <div>• Single organization perpetual license</div>
+                <div>• Native GUI, CLI, custom logo, custom pricing &amp; EN/DE manuals</div>
+                <div>• HTML + Auto-PDF + 2 Excel CSVs + JSON Diff</div>
+              </div>
+              <div class="bg-[#070B12] border border-cyan-500/30 rounded-lg p-4 space-y-1.5">
+                <div class="font-semibold text-cyan-400">MSP Edition — $249</div>
+                <div>• <strong>Unlimited managed client tenants</strong> (commercial license)</div>
+                <div>• Full white-label branding (<code class="text-cyan-300">branding.json</code>)</div>
+                <div>• Includes <code class="text-cyan-300">Invoke-MultiTenantCostAudit.ps1</code> + Portfolio CSV</div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
+          <div class="np-card rounded-xl p-6 space-y-4 border-cyan-500/30">
+            <div>
+              <div class="text-xs font-mono text-cyan-400 uppercase">One-Time Purchase · Full Source Code</div>
+              <div class="mt-1 flex items-baseline gap-2">
+                <span class="text-3xl font-bold text-slate-100">$79</span>
+                <span class="text-xs text-slate-400 font-mono">Standard · $249 MSP</span>
+              </div>
+            </div>
+            <div class="space-y-2.5 text-sm">
+              <a href="https://nightpulselabs.gumroad.com/l/m365-license-cost-saver-auditor" target="_blank" rel="noopener noreferrer" class="block text-center np-bg-cyan font-semibold px-4 py-3 rounded-lg transition">Buy on Gumroad ($79 / $249 MSP)</a>
+              <a href="https://nightpulselab.itch.io/m365-license-cost-saver-auditor" target="_blank" rel="noopener noreferrer" class="block text-center bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium px-4 py-2.5 rounded-lg transition">Buy on itch.io ($79 Standard)</a>
+            </div>
+            <div class="pt-3 border-t border-slate-800 space-y-2 text-xs">
+              <div class="text-slate-400 font-semibold">Inspect Complete User Manuals (PDF)</div>
+              <div class="flex gap-2">
+                <a href="../assets/manuals/m365-license-cost-saver-auditor-manual-en.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Manual EN</a>
+                <a href="../assets/manuals/m365-license-cost-saver-auditor-handbuch-de.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded bg-slate-900 border border-slate-700 text-cyan-300 hover:border-cyan-500/50 transition">Handbuch DE</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="np-card rounded-xl p-5 space-y-3 border-slate-800">
+            <div class="text-xs font-mono text-cyan-400 uppercase">Security &amp; Read-Only Guarantee</div>
+            <p class="text-xs text-slate-300 leading-relaxed">100% strictly read-only Microsoft Graph scopes (<code class="text-cyan-300">User.Read.All</code>, <code class="text-cyan-300">Directory.Read.All</code>, <code class="text-cyan-300">AuditLog.Read.All</code>, <code class="text-cyan-300">Organization.Read.All</code>). Zero telemetry, XSS-encoded output, zero plaintext secrets. Sold As-Is with 14-day fair refund.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-[#070B12]">
+    <div class="max-w-[1680px] mx-auto px-6 xl:px-14 py-6 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-4">
+      <div>© 2027 Nightpulse Labs · Switzerland · Zero Cookies · Zero Telemetry</div>
+      <div class="flex flex-wrap gap-5">
+        <a href="../index.html" class="hover:text-cyan-400 transition">Home</a>
+        <a href="../downloads.html" class="hover:text-cyan-400 transition">Downloads</a>
+        <a href="../privacy.html" class="hover:text-cyan-400 transition">Privacy</a>
+        <a href="../terms.html" class="hover:text-cyan-400 transition">Terms</a>
+        <a href="mailto:info@nightpulselabs.com" class="hover:text-cyan-400 transition">info@nightpulselabs.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
